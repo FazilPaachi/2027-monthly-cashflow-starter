@@ -1,0 +1,12 @@
+Date,Description,Category,Type,Amount,Payment Mode,Notes
+2027-01-01,"Monthly Salary - Jan",Salary,Income,85000,NetBanking,"Primary income (sample)"
+2027-01-02,"Apartment Rent - Jan",Housing & Rent,Expense,18000,UPI,"Fixed monthly"
+2027-01-03,"Index Fund SIP",SIP / Index Funds,Savings,15000,Auto-Debit,"Long-term investment"
+2027-01-05,"Monthly Groceries",Groceries,Expense,6850,UPI,"Essentials"
+2027-01-06,"Electricity & Broadband",Utilities & Internet,Expense,3050,Auto-Debit,"Utilities"
+2027-01-08,"Cloud & Productivity Apps",Subscriptions,Expense,1399,Credit Card,"Recurring"
+2027-01-12,"Emergency Fund Transfer",Emergency Fund,Savings,5000,NetBanking,"Liquid reserve"
+2027-01-14,"Gym & Wellness",Health & Wellness,Expense,2400,UPI,"Monthly pass"
+2027-01-17,"Dining & Coffee",Dining & Takeout,Expense,2650,UPI,"Social"
+2027-01-20,"Fuel & Commute",Transport,Expense,2950,Credit Card,"Travel"
+2027-01-25,"Side Project Invoice",Freelance / Side Income,Income,14500,NetBanking,"Extra income (sample)"
